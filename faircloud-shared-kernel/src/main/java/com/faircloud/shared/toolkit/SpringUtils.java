@@ -4,14 +4,13 @@ import org.jspecify.annotations.NonNull;
 import org.springframework.beans.BeansException;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.ApplicationContextAware;
-import org.springframework.stereotype.Component;
 
 /**
- * Spring工具类
+ * Spring 工具类，由 web starter 通过 AutoConfiguration.imports 注册为 Bean，
+ * 无需在业务代码中手动声明
  *
  * @author Felix Cheng
  */
-@Component
 public class SpringUtils implements ApplicationContextAware {
 
     private static ApplicationContext context;

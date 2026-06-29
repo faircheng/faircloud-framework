@@ -14,7 +14,7 @@ public class ValidatorUtils {
     /**
      * 手机号码正则
      */
-    private static final Pattern MOBILE_PATTERN = Pattern.compile("1\\d{10}");
+    private static final Pattern MOBILE_PATTERN = Pattern.compile("1[3-9]\\d{9}");
 
     /**
      * 邮箱正则

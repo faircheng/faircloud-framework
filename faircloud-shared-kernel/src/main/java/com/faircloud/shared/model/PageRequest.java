@@ -8,7 +8,10 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 
 /**
- * 分页查询对象
+ * 分页请求参数（HTTP API 层使用）
+ *
+ * <p>作为 Controller 的请求入参，携带 Bean Validation 注解，由 Spring MVC 自动校验。
+ * 应用层内部的分页查询对象请使用 {@link com.faircloud.shared.core.application.query.PageQuery}（record，不含校验注解）。
  *
  * @author Felix Cheng
  */
