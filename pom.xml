@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.faircloud</groupId>
+    <artifactId>faircloud-framework</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <description>公司级 Spring Boot Starter 框架，提供统一的依赖管理和基础设施组件</description>
+    <url>https://github.com/faircheng/faircloud-framework</url>
+    <inceptionYear>2025</inceptionYear>
+
+    <licenses>
+        <license>
+            <name>Apache License 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>felix</id>
+            <name>Felix Cheng</name>
+            <email>felix@faircloud.com</email>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/faircheng/faircloud-framework</url>
+        <connection>scm:git:git://github.com/faircheng/faircloud-framework.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/faircheng/faircloud-framework.git</developerConnection>
+    </scm>
+
+    <modules>
+        <module>faircloud-framework-dependencies</module>
+        <module>faircloud-framework-parent</module>
+        <module>faircloud-shared-kernel</module>
+        <module>faircloud-spring-boot-starters</module>
+    </modules>
+</project>
