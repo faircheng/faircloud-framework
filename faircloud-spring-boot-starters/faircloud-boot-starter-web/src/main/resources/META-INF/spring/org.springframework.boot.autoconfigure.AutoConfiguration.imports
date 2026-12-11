@@ -1,0 +1,2 @@
+com.faircloud.web.spring.autoconfigure.WebAutoConfiguration
+com.faircloud.shared.toolkit.SpringUtils

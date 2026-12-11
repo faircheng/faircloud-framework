@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.faircloud</groupId>
+        <artifactId>faircloud-framework-parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../faircloud-framework-parent/pom.xml</relativePath>
+    </parent>
+
+    <artifactId>faircloud-spring-boot-starters</artifactId>
+    <packaging>pom</packaging>
+    <description>这是一个聚合模块（Parent 也是 faircloud-framework-parent），下属多个具体的子 Starter。</description>
+
+    <modules>
+        <module>faircloud-boot-starter-web</module>
+        <module>faircloud-boot-starter-mybatis-plus</module>
+        <module>faircloud-boot-starter-feign</module>
+        <module>faircloud-boot-starter-catchlog</module>
+        <module>faircloud-boot-starter-auth</module>
+        <module>faircloud-boot-starter-audit</module>
+        <module>faircloud-boot-starter-saga</module>
+        <module>faircloud-boot-starter-crypto</module>
+        <module>faircloud-boot-starter-storage</module>
+    </modules>
+</project>
